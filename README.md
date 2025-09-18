@@ -90,4 +90,4 @@ Yadav Singh
 
 ## 📜 License
 
-Released under the MIT License — see LICENSE for details.
+Released under the APACHE 2.0 License — see LICENSE for details.
