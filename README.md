@@ -2,6 +2,12 @@
 
 This repository contains Python scripts for analyzing data from the research paper "Social Media’s Affect on Mood" (Yadav Singh, PSYC 201W). The analysis uses raw data to examine the emotional impact of social media content.
 
+## Tech Stack  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" />
+
+</p
+
 ## 📄 Overview
 
 Scripts automate:
