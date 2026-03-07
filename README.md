@@ -6,7 +6,7 @@ This repository contains Python scripts for analyzing data from the research pap
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python" />
 
-</p
+</p>
 
 ## 📄 Overview
 
